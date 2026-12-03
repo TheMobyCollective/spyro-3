@@ -34,7 +34,7 @@
 - [ ] MobyUpdate_201_level_42
 - [ ] MobyUpdate_205_level_42
 - [x] MobyUpdate_209_level_42
-- [ ] MobyUpdate_260_level_42
+- [x] MobyUpdate_260_level_42
 - [ ] MobyUpdate_212_level_42
 - [ ] MobyUpdate_272_level_42
 - [ ] MobyUpdate_306_level_42

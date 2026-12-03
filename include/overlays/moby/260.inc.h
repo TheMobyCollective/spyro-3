@@ -5,7 +5,6 @@
 #include "moby_props.h"
 
 // Gem (etc.) 3D number
-// TODO - there's probably asm for this sticking around, and this will need to be implemented for all levels
 
 // functions
 extern int func_80019194(Vector3D*, int);

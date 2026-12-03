@@ -41,7 +41,7 @@
 - [ ] MobyUpdate_326_level_35
 - [x] MobyUpdate_541_level_35
 - [ ] MobyUpdate_482_level_35
-- [ ] MobyUpdate_260_level_35
+- [x] MobyUpdate_260_level_35
 - [ ] MobyUpdate_272_level_35
 - [ ] MobyUpdate_29_level_35
 - [ ] MobyUpdate_408_level_35
