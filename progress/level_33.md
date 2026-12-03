@@ -43,7 +43,7 @@
 - [ ] MobyUpdate_482_level_33
 - [ ] MobyUpdate_200_level_33
 - [ ] MobyUpdate_201_level_33
-- [ ] MobyUpdate_260_level_33
+- [x] MobyUpdate_260_level_33
 - [ ] MobyUpdate_272_level_33
 - [ ] MobyUpdate_306_level_33
 - [ ] MobyUpdate_483_level_33
