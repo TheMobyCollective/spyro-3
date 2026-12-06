@@ -94,7 +94,7 @@ extern void (*unk_ovlheader_80074390)(void); // 80074390, types TODO
 extern void (*unk_ovlheader_80074394)(void); // 80074394, types TODO
 extern void (*unk_ovlheader_80074398)(void); // 80074398, types TODO
 extern void (*unk_ovlheader_8007439C)(void); // 8007439C, types TODO
-extern void (*unk_ovlheader_800743A0)(void); // 800743A0, types TODO, likely Moby is in sphere (moby, centre, radius)
+extern int (*unk_ovlheader_800743A0)(Moby*, Vector3D*, int); // 800743A0, likely Moby is in sphere (moby, centre, radius)
 extern void (*unk_ovlheader_800743A4)(void); // 800743A4, types TODO, likely Get closest node (with upper and lower bounds, unlike the one in mobyutil)
 
 // ?

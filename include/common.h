@@ -339,7 +339,7 @@ typedef struct {
 
 typedef struct {
     int speedwayIndex; // 8006FA38
-    int gameMode;
+    int gameMode; // 1 for time trial, 2 for race, 3 for Hunter
     int dat_8006fa40;
     int dat_8006fa44;
     int dat_8006fa48;

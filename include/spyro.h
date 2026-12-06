@@ -305,7 +305,7 @@ typedef struct {
         struct {
             int unk144;       // 144
             short unk148;     // 148
-            short unk14A;     // 14A
+            short unk14A;     // 14A // spin direction? -1/1 for anti/clockwise
             int unk14C;       // 14C
             int unk150;       // 150
             Vector3D unk154;  // 154 // angular velocity (roll/pitch/yaw) // consider making a new type

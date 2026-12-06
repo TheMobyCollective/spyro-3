@@ -182,6 +182,13 @@ typedef struct {
 } MobyTag_90;
 
 typedef struct {
+    int unk0[0x4C];
+    int unk130;
+    short unk134;
+    short unk136;
+} MobyVars103;
+
+typedef struct {
     int unk0;
     int unk4;
     int unk8;
@@ -199,6 +206,14 @@ typedef struct {
 	char unk2;
 	char unk3;
 } MobyTag_326;
+
+typedef struct {
+    int unk0;
+    int m_IsRaceStar;
+    short unk8;
+    short unkA;
+    int m_HunterLink;
+} MobyVars338;
 
 typedef struct {
     int unk0;
@@ -305,6 +320,15 @@ typedef struct {
     char unk6;
     char unk7;
 } MobyVars265;
+
+typedef struct {
+    int unk0;
+    Vector3D unk4;
+} MobyVars730;
+
+typedef struct {
+    int unk0;
+} MobyVars971;
 
 typedef struct {
     BoxTag box;
