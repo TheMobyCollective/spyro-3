@@ -26,7 +26,7 @@
 - [ ] MobyUpdate_120_level_40
 - [ ] MobyUpdate_200_level_40
 - [ ] MobyUpdate_201_level_40
-- [ ] MobyUpdate_260_level_40
+- [x] MobyUpdate_260_level_40
 - [ ] MobyUpdate_272_level_40
 - [ ] MobyUpdate_306_level_40
 - [ ] MobyUpdate_563_level_40

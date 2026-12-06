@@ -28,7 +28,7 @@
 - [ ] MobyUpdate_326_level_47
 - [x] MobyUpdate_541_level_47
 - [ ] MobyUpdate_482_level_47
-- [ ] MobyUpdate_260_level_47
+- [x] MobyUpdate_260_level_47
 - [ ] MobyUpdate_272_level_47
 - [ ] MobyUpdate_194_level_47
 - [ ] MobyUpdate_1023_level_47
