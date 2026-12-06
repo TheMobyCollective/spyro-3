@@ -86,10 +86,27 @@ typedef struct {
     int angle;
 } BoxTag;
 
+typedef struct {
+    SpeechProps speech;
+    int unk14[8];
+    int m_UnkAngle;
+    Vector3D m_UnkVector;
+} MobyVars15;
+
+typedef struct {
+    SpeechProps speech;
+    int unk14[8];
+    int m_UnkAngle;
+    Vector3D m_UnkVector;
+} MobyVars57;
+
 // Agent 9 - Class 99
 typedef struct {
     SpeechProps speech;
-    int unk14[23];
+    int unk14[8];
+    int m_UnkAngle;
+    Vector3D m_UnkVector;
+    int unk44[11];
     Moby* unk70;
     int unk74;
     int unk78;
@@ -98,21 +115,7 @@ typedef struct {
     int unk84;
     int* unk88;
 	// ...
-} MobyTag_99;
-
-typedef struct {
-    SpeechProps unk0;
-    int unk14; // several lines padding for dialogue pointers
-    int unk18;
-    int unk1C;
-    int unk20;
-    int unk24;
-    int unk28;
-    int unk2C;
-    int unk30;
-    int unk34;
-    Vector3D unk38;
-} MobyVars_Critter; // which one? probably all of them use this as a base
+} MobyVars99;
 
 typedef struct {
     Vector3D unk0;
@@ -163,13 +166,11 @@ typedef struct {
 	int unk3C;
 	int unk40;
 	int unk44;
-	int unk48;
-	int unk4C;
-	int unk50;
-	int unk54;
+	int m_UnkAngle;
+	Vector3D m_UnkVector;
 	int unk58;
 	int unk5C;
-} MobyTag_89;
+} MobyVars89;
 
 typedef struct {
 	int unk0; // mostly guesswork

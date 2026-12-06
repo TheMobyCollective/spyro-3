@@ -8,7 +8,7 @@
 #include "spu.h"
 #include "spyro.h"
 
-// TODO - apparently asm still to remove
+// TODO - 10, 20, 30, 40, 37
 
 // Collision - unclear types
 extern int func_8001A358(Vector3D*, int);

@@ -24,7 +24,7 @@ void func_8001204C() {
     SetGeomScreen(g_Camera.unk1c4[5] + 0x155);
     g_Camera.unk1c4[4] = 0;
     if (g_Spyro.critterMode == CRITTER_AGENT_9) {
-        MobyTag_99* tag = g_Spyro.critterMobyPtr->mobyTag;
+        MobyVars99* tag = g_Spyro.critterMobyPtr->mobyTag;
         if ((g_Pad.state.held & PAD_SQUARE) &&
             (g_Spyro.animationState == ANIMATION_STATE_AGENT_9_BOMB_HOLD
                  || (g_Spyro.animationState == ANIMATION_STATE_AGENT_9_BOMB_RAISE

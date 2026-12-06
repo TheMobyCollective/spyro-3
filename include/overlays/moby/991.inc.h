@@ -21,13 +21,21 @@ void MOBYUPDATE(991) (Moby* pMoby) {
         Vector3D v;
         char temp_s1;
         int temp_s2;
-        MobyVars_Critter* pCritterVars = (MobyVars_Critter*)g_Spyro.critterMobyPtr->mobyTag;
+        #if LEVEL_ID == 16
+        MobyVars57* pCritterVars = (MobyVars57*)g_Spyro.critterMobyPtr->mobyTag;
+        #elif LEVEL_ID == 26
+        MobyVars89* pCritterVars = (MobyVars89*)g_Spyro.critterMobyPtr->mobyTag;
+        #elif LEVEL_ID == 36
+        MobyVars15* pCritterVars = (MobyVars15*)g_Spyro.critterMobyPtr->mobyTag;
+        #elif LEVEL_ID == 46
+        MobyVars99* pCritterVars = (MobyVars99*)g_Spyro.critterMobyPtr->mobyTag;
+        #endif
         
-        temp_s1 = pCritterVars->unk34 - 0x80;
-        v.x = (g_Cos[pCritterVars->unk34] * 13) >> 5;
-        v.y = (g_Sin[pCritterVars->unk34] * 13) >> 5;
+        temp_s1 = pCritterVars->m_UnkAngle - 0x80;
+        v.x = (g_Cos[pCritterVars->m_UnkAngle] * 13) >> 5;
+        v.y = (g_Sin[pCritterVars->m_UnkAngle] * 13) >> 5;
         v.z = 0;
-        func_8004F194(&v, &v, &pCritterVars->unk38);
+        func_8004F194(&v, &v, &pCritterVars->m_UnkVector);
         temp_s2 = g_Spyro.critterMobyPtr->state;
         g_Spyro.critterMobyPtr->state = 0;
         func_8003B7B4(&g_Spyro.critterMobyPtr->state, 1, &unsavedData);

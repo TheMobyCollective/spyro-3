@@ -96,7 +96,7 @@ Moby* NAME_OVERLAY_FUNCTION(MobySpawn) (int mobyClass, Moby* linkedMoby) {
 #ifdef HAS_MOBY_90
     case 90:
     {
-        MobyTag_89* byrdTag;
+        MobyVars89* byrdTag;
         MobyTag_90* mobyTag;
         
         byrdTag = linkedMoby->mobyTag;
