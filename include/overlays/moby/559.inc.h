@@ -2,11 +2,11 @@
 #include "mobyutil.h"
 
 /**
- * MobyUpdate_459() - MATCHING
+ * MobyUpdate_559() - MATCHING
  * Sunrise Spring Home breakable rock fragments
  * https://decomp.me/scratch/ebfYd
  */
 
-void MOBYUPDATE(459) (Moby* moby) {
+void MOBYUPDATE(559) (Moby* moby) {
     func_80039714(moby);
 }
