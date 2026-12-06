@@ -136,6 +136,28 @@ typedef struct {
 // Less common mobys
 
 typedef struct {
+    SpeechProps m_Speech;
+
+    // speech padding
+    int unk14;
+    int unk18;
+    int unk1C;
+    int unk20;
+    int unk24;
+
+    int unk28;    
+    int m_PortalLink; // moby index
+
+    // Observed for Sunrise Spring Home / Sheila (527)
+    // Unclear if this is the case for 20/30/40
+    PathData* unk30;
+    int unk34;
+    int unk38;
+    int m_Hub2HubLink; // moby link to balloon / HUB2HUB vehicle
+    int unk40;
+} MobyVars_HubCritter; // e.g. 527, probably shared
+
+typedef struct {
     int unk0;
     int unk4;
     int unk8;
@@ -144,8 +166,14 @@ typedef struct {
 } MobyVars71; // possibly shared with 235 due to similar functions
 
 typedef struct {
-	Vector3D unk0; // PLACEHOLDER, unsure of length
-} MobyTag_76;
+    int unk0;
+    int unk4;
+    int unk8;
+    int unkC;
+    int unk10;
+    int unk14;
+    int unk18;
+} MobyVars76; // maybe just the common fragment one? to review
 
 typedef struct {
 	int unk0; // mostly guesswork
@@ -237,8 +265,24 @@ typedef struct {
 } MobyVars482;
 
 typedef struct {
+    int m_CritterLink;
+} MobyVars498;
+
+typedef struct {
     int unk0; // timer, probably could use a common vars
 } MobyVars541;
+
+typedef struct {
+    int unk0;
+    int unk4;
+} MobyVars567;
+
+typedef struct {
+    Vector3D unk0;
+    int unkC;
+    int unk10;
+    char unk14;
+} MobyVars585;
 
 typedef struct {
     int unk0;
@@ -344,6 +388,14 @@ typedef struct {
 typedef struct {
     int unk0;
     int unk4;
+    int unk8;
+    int m_ProgressFlagIdx;
+    int unk10;
+} MobyVars988;
+
+typedef struct {
+    int unk0;
+    int unk4;
 } MobyVars993;
 
 typedef struct {
@@ -355,5 +407,13 @@ typedef struct {
 typedef struct {
     int unk0;
 } MobyVars1004;
+
+typedef struct {
+    PathData* unk0;
+    Moby* unk4;
+    int unk8;
+    int unkC;
+    int unk10;
+} MobyVars1014;
 
 #endif

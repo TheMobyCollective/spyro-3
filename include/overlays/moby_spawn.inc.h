@@ -76,7 +76,7 @@ Moby* NAME_OVERLAY_FUNCTION(MobySpawn) (int mobyClass, Moby* linkedMoby) {
 #ifdef HAS_MOBY_76
     case 76:
     {
-        MobyTag_76* mobyTag;
+        MobyVars76* mobyTag;
         
         if ((linkedMoby->mobyClass == mobyClass) || (linkedMoby->mobyClass == 0x142) || (linkedMoby->mobyClass == 0x15C)) {
             mobyTag = linkedMoby->mobyTag;

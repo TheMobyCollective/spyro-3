@@ -48,6 +48,7 @@ extern DB* D_8006C600; // current DB?
 // ...
 extern int D_8006C634;
 // ...
+extern int D_8006C640;
 extern int D_8006C644;
 
 // consolidate these
