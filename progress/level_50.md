@@ -81,7 +81,7 @@
 - [ ] MobyUpdate_1022_level_50
 - [ ] MobyUpdate_92_level_50
 - [x] MobyUpdate_265_level_50
-- [ ] MobyUpdate_338_level_50
+- [x] MobyUpdate_338_level_50
 - [ ] MobyUpdate_364_level_50
 - [x] MobyUpdate_426_level_50
 - [ ] MobyUpdate_427_level_50

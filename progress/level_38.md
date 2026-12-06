@@ -59,7 +59,7 @@
 - [ ] MobyUpdate_655_level_38
 - [ ] MobyUpdate_681_level_38
 - [ ] MobyUpdate_700_level_38
-- [ ] MobyUpdate_971_level_38
+- [x] MobyUpdate_971_level_38
 - [ ] MobyUpdate_972_level_38
 <!-- moby_spawn -->
 - [ ] func_level_38_80082C6C

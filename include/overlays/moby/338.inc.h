@@ -90,8 +90,12 @@ void MOBYUPDATE(338) (Moby* pMoby) {
         }
         #else
         if (pVars->m_HunterLink != -1) {
+            #if LEVEL_ID == 32
             MobyVars103* pHunterVars = (MobyVars103*)D_8006C550[pVars->m_HunterLink].mobyTag;
-            pHunterVars->unk134 += pHunterVars->unk136;
+            #elif LEVEL_ID == 50
+            MobyVars117* pHunterVars = (MobyVars117*)D_8006C550[pVars->m_HunterLink].mobyTag;
+            #endif
+            pHunterVars->m_UnkShort1 += pHunterVars->m_UnkShort2;
         }
         #endif
         

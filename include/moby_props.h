@@ -184,9 +184,15 @@ typedef struct {
 typedef struct {
     int unk0[0x4C];
     int unk130;
-    short unk134;
-    short unk136;
+    short m_UnkShort1;
+    short m_UnkShort2;
 } MobyVars103;
+
+typedef struct {
+    int unk0[0x53];
+    short m_UnkShort1;
+    short m_UnkShort2;
+} MobyVars117;
 
 typedef struct {
     int unk0;

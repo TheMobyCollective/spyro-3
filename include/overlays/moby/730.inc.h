@@ -23,16 +23,16 @@ void MOBYUPDATE(730) (Moby* pMoby) {
         return;
     }
     
-    pMoby->angle.pitch = g_Cos[(char)(pVars->unk0 * 4)] >> 7;
+    pMoby->angle.pitch = g_Sin[(char)(pVars->unk0 * 4)] >> 7;
     if (pMoby->mobyClass != 730) {
         pMoby->angle.pitch += 0x40;
     }
     
-    temp_v1 = g_Cos[(char)(pVars->unk0 * 4)] >> 8;
-    v.x = (g_Sin[pMoby->angle.yaw] * temp_v1) >> 12;
-    v.y = (g_Cos[pMoby->angle.yaw] * temp_v1) >> 12;
+    temp_v1 = g_Sin[(char)(pVars->unk0 * 4)] >> 8;
+    v.x = (g_Cos[pMoby->angle.yaw] * temp_v1) >> 12;
+    v.y = (g_Sin[pMoby->angle.yaw] * temp_v1) >> 12;
     v.z = 0;
-    v.z = -ABS(g_Sin[(char)(pVars->unk0 * 4)] >> 8);
+    v.z = -ABS(g_Cos[(char)(pVars->unk0 * 4)] >> 8);
     
     func_8004F194(&pMoby->position, &pMoby->position, &v);
     func_8004F194(&pMoby->position, &pMoby->position, &pVars->unk4);

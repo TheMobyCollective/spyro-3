@@ -52,7 +52,7 @@
 - [ ] MobyUpdate_604_level_15
 - [ ] MobyUpdate_144_level_15
 - [ ] MobyUpdate_329_level_15
-- [ ] MobyUpdate_338_level_15
+- [x] MobyUpdate_338_level_15
 - [x] MobyUpdate_340_level_15
 - [ ] MobyUpdate_349_level_15
 - [ ] MobyUpdate_363_level_15

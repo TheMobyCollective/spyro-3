@@ -60,7 +60,7 @@
 - [ ] MobyUpdate_720_level_48
 - [ ] MobyUpdate_724_level_48
 - [ ] MobyUpdate_963_level_48
-- [ ] MobyUpdate_971_level_48
+- [x] MobyUpdate_971_level_48
 - [ ] MobyUpdate_975_level_48
 <!-- moby_spawn -->
 - [ ] func_level_48_80082498

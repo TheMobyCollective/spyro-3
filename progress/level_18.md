@@ -64,7 +64,7 @@
 - [ ] MobyUpdate_710_level_18
 - [ ] MobyUpdate_957_level_18
 - [ ] MobyUpdate_960_level_18
-- [ ] MobyUpdate_971_level_18
+- [x] MobyUpdate_971_level_18
 - [ ] MobyUpdate_981_level_18
 <!-- moby_spawn -->
 - [ ] func_level_18_8008309C
