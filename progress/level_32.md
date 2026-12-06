@@ -47,7 +47,7 @@
 - [ ] MobyUpdate_16_level_32
 - [ ] MobyUpdate_120_level_32
 - [ ] MobyUpdate_326_level_32
-- [ ] MobyUpdate_200_level_32
+- [x] MobyUpdate_200_level_32
 - [ ] MobyUpdate_201_level_32
 - [x] MobyUpdate_209_level_32
 - [x] MobyUpdate_260_level_32

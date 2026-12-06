@@ -36,8 +36,8 @@
 - [ ] MobyUpdate_120_level_34
 - [ ] MobyUpdate_326_level_34
 - [x] MobyUpdate_541_level_34
-- [ ] MobyUpdate_482_level_34
-- [ ] MobyUpdate_200_level_34
+- [x] MobyUpdate_482_level_34
+- [x] MobyUpdate_200_level_34
 - [ ] MobyUpdate_201_level_34
 - [ ] MobyUpdate_204_level_34
 - [ ] MobyUpdate_206_level_34

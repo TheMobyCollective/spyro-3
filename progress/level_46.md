@@ -32,7 +32,7 @@
 - [ ] MobyUpdate_1_level_46
 - [ ] MobyUpdate_16_level_46
 - [ ] MobyUpdate_120_level_46
-- [ ] MobyUpdate_200_level_46
+- [x] MobyUpdate_200_level_46
 - [ ] MobyUpdate_201_level_46
 - [ ] MobyUpdate_208_level_46
 - [x] MobyUpdate_260_level_46

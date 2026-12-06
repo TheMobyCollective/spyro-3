@@ -28,8 +28,8 @@
 - [ ] MobyUpdate_120_level_20
 - [ ] MobyUpdate_326_level_20
 - [x] MobyUpdate_541_level_20
-- [ ] MobyUpdate_482_level_20
-- [ ] MobyUpdate_200_level_20
+- [x] MobyUpdate_482_level_20
+- [x] MobyUpdate_200_level_20
 - [ ] MobyUpdate_201_level_20
 - [x] MobyUpdate_209_level_20
 - [x] MobyUpdate_260_level_20

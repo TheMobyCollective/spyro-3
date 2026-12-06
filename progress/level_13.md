@@ -29,7 +29,7 @@
 - [ ] MobyUpdate_16_level_13
 - [ ] MobyUpdate_120_level_13
 - [ ] MobyUpdate_326_level_13
-- [ ] MobyUpdate_200_level_13
+- [x] MobyUpdate_200_level_13
 - [ ] MobyUpdate_201_level_13
 - [ ] MobyUpdate_205_level_13
 - [ ] MobyUpdate_208_level_13

@@ -36,7 +36,7 @@
 - [ ] MobyUpdate_16_level_43
 - [ ] MobyUpdate_120_level_43
 - [ ] MobyUpdate_326_level_43
-- [ ] MobyUpdate_200_level_43
+- [x] MobyUpdate_200_level_43
 - [ ] MobyUpdate_201_level_43
 - [x] MobyUpdate_260_level_43
 - [ ] MobyUpdate_272_level_43

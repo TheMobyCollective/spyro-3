@@ -32,7 +32,7 @@
 - [ ] MobyUpdate_120_level_38
 - [ ] MobyUpdate_326_level_38
 - [x] MobyUpdate_541_level_38
-- [ ] MobyUpdate_482_level_38
+- [x] MobyUpdate_482_level_38
 - [x] MobyUpdate_260_level_38
 - [ ] MobyUpdate_272_level_38
 - [ ] MobyUpdate_132_level_38

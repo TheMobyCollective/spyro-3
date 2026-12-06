@@ -40,7 +40,7 @@
 - [ ] MobyUpdate_1_level_11
 - [ ] MobyUpdate_16_level_11
 - [ ] MobyUpdate_120_level_11
-- [ ] MobyUpdate_200_level_11
+- [x] MobyUpdate_200_level_11
 - [ ] MobyUpdate_201_level_11
 - [x] MobyUpdate_260_level_11
 - [ ] MobyUpdate_272_level_11

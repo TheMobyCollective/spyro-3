@@ -26,7 +26,7 @@
 - [ ] MobyUpdate_1_level_36
 - [ ] MobyUpdate_16_level_36
 - [ ] MobyUpdate_120_level_36
-- [ ] MobyUpdate_200_level_36
+- [x] MobyUpdate_200_level_36
 - [ ] MobyUpdate_201_level_36
 - [x] MobyUpdate_260_level_36
 - [ ] MobyUpdate_272_level_36

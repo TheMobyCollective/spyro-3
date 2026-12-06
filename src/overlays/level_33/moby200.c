@@ -1,5 +1,4 @@
 #include "common.h"
 #include "level/33.h"
 
-//#include "overlays/moby/200.inc.h"
-INCLUDE_ASM("asm/nonmatchings/overlays/level_33/moby", func_level_33_80078800);
+#include "overlays/moby/200.inc.h"

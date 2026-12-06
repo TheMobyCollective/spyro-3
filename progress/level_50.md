@@ -50,7 +50,7 @@
 - [ ] MobyUpdate_120_level_50
 - [ ] MobyUpdate_326_level_50
 - [x] MobyUpdate_541_level_50
-- [ ] MobyUpdate_482_level_50
+- [x] MobyUpdate_482_level_50
 - [ ] MobyUpdate_201_level_50
 - [x] MobyUpdate_260_level_50
 - [ ] MobyUpdate_272_level_50
