@@ -42,7 +42,7 @@
 - [ ] MobyUpdate_198_level_13
 - [ ] MobyUpdate_408_level_13
 - [ ] MobyUpdate_1022_level_13
-- [ ] MobyUpdate_76_level_13
+- [x] MobyUpdate_76_level_13
 - [ ] MobyUpdate_85_level_13
 - [ ] MobyUpdate_88_level_13
 - [ ] MobyUpdate_89_level_13
@@ -62,7 +62,7 @@
 - [x] MobyUpdate_993_level_13
 - [ ] MobyUpdate_999_level_13
 - [ ] MobyUpdate_1011_level_13
-- [ ] MobyUpdate_1018_level_13
+- [x] MobyUpdate_1018_level_13
 - [ ] MobyUpdate_1019_level_13
 - [ ] MobyUpdate_132_level_13
 - [x] MobyUpdate_290_level_13

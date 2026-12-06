@@ -77,8 +77,8 @@
 - [ ] MobyUpdate_996_level_24
 - [ ] MobyUpdate_5_level_24
 - [ ] MobyUpdate_6_level_24
-- [ ] MobyUpdate_9_level_24
-- [ ] MobyUpdate_10_level_24
+- [x] MobyUpdate_9_level_24
+- [x] MobyUpdate_10_level_24
 - [ ] MobyUpdate_17_level_24
 - [ ] MobyUpdate_100_level_24
 <!-- moby_spawn -->

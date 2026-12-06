@@ -48,7 +48,7 @@
 - [ ] MobyUpdate_381_level_28
 - [ ] MobyUpdate_382_level_28
 - [ ] MobyUpdate_453_level_28
-- [ ] MobyUpdate_567_level_28
+- [x] MobyUpdate_567_level_28
 - [ ] MobyUpdate_577_level_28
 - [ ] MobyUpdate_593_level_28
 - [ ] MobyUpdate_600_level_28

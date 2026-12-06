@@ -76,9 +76,9 @@ Moby* NAME_OVERLAY_FUNCTION(MobySpawn) (int mobyClass, Moby* linkedMoby) {
 #ifdef HAS_MOBY_76
     case 76:
     {
-        MobyVars76* mobyTag;
+        MobyVars76* mobyTag; // actually, should be for 76, 322, or 348
         
-        if ((linkedMoby->mobyClass == mobyClass) || (linkedMoby->mobyClass == 0x142) || (linkedMoby->mobyClass == 0x15C)) {
+        if ((linkedMoby->mobyClass == mobyClass) || (linkedMoby->mobyClass == 322) || (linkedMoby->mobyClass == 348)) {
             mobyTag = linkedMoby->mobyTag;
             unk_ovlheader_800743E4(&newMoby->position, (rand() & 0xFF) - 0x7F, (rand() & 0xFF) - 0x7F, &mobyTag->unk0);
         } else {

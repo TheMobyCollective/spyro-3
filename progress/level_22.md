@@ -64,7 +64,7 @@
 - [ ] MobyUpdate_566_level_22
 - [ ] MobyUpdate_585_level_22
 - [ ] MobyUpdate_728_level_22
-- [ ] MobyUpdate_1014_level_22
+- [x] MobyUpdate_1014_level_22
 - [ ] MobyUpdate_1022_level_22
 - [ ] MobyUpdate_89_level_22
 - [ ] MobyUpdate_90_level_22

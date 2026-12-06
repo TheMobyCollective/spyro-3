@@ -49,7 +49,7 @@
 - [x] MobyUpdate_993_level_14
 - [ ] MobyUpdate_999_level_14
 - [ ] MobyUpdate_1011_level_14
-- [ ] MobyUpdate_1018_level_14
+- [x] MobyUpdate_1018_level_14
 - [ ] MobyUpdate_132_level_14
 - [x] MobyUpdate_290_level_14
 - [ ] MobyUpdate_311_level_14

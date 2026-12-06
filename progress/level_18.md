@@ -52,7 +52,7 @@
 - [ ] MobyUpdate_390_level_18
 - [ ] MobyUpdate_453_level_18
 - [ ] MobyUpdate_521_level_18
-- [ ] MobyUpdate_567_level_18
+- [x] MobyUpdate_567_level_18
 - [ ] MobyUpdate_577_level_18
 - [ ] MobyUpdate_578_level_18
 - [ ] MobyUpdate_588_level_18

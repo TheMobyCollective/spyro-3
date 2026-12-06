@@ -48,7 +48,7 @@
 - [ ] MobyUpdate_431_level_10
 - [ ] MobyUpdate_432_level_10
 - [x] MobyUpdate_486_level_10
-- [ ] MobyUpdate_498_level_10
+- [x] MobyUpdate_498_level_10
 - [ ] MobyUpdate_514_level_10
 - [ ] MobyUpdate_516_level_10
 - [ ] MobyUpdate_561_level_10
