@@ -51,7 +51,7 @@
 - [ ] MobyUpdate_647_level_12
 - [ ] MobyUpdate_704_level_12
 - [ ] MobyUpdate_1001_level_12
-- [ ] MobyUpdate_1022_level_12
+- [x] MobyUpdate_1022_level_12
 - [ ] MobyUpdate_182_level_12
 - [ ] MobyUpdate_287_level_12
 - [ ] MobyUpdate_1016_level_12

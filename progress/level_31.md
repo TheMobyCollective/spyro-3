@@ -44,7 +44,7 @@
 - [x] MobyUpdate_1003_level_31
 - [ ] MobyUpdate_198_level_31
 - [ ] MobyUpdate_408_level_31
-- [ ] MobyUpdate_1022_level_31
+- [x] MobyUpdate_1022_level_31
 - [ ] MobyUpdate_182_level_31
 - [ ] MobyUpdate_232_level_31
 - [ ] MobyUpdate_233_level_31

@@ -54,7 +54,7 @@
 - [ ] MobyUpdate_408_level_41
 - [ ] MobyUpdate_459_level_41
 - [ ] MobyUpdate_460_level_41
-- [ ] MobyUpdate_1022_level_41
+- [x] MobyUpdate_1022_level_41
 - [ ] MobyUpdate_15_level_41
 - [ ] MobyUpdate_65_level_41
 - [ ] MobyUpdate_182_level_41

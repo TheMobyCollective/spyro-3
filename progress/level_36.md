@@ -40,7 +40,7 @@
 - [ ] MobyUpdate_75_level_36
 - [ ] MobyUpdate_116_level_36
 - [ ] MobyUpdate_118_level_36
-- [ ] MobyUpdate_122_level_36
+- [x] MobyUpdate_122_level_36
 - [ ] MobyUpdate_135_level_36
 - [ ] MobyUpdate_136_level_36
 - [ ] MobyUpdate_137_level_36

@@ -61,7 +61,7 @@
 - [ ] MobyUpdate_132_level_10
 - [x] MobyUpdate_290_level_10
 - [ ] MobyUpdate_311_level_10
-- [ ] MobyUpdate_997_level_10
+- [x] MobyUpdate_997_level_10
 <!-- moby_spawn -->
 - [ ] func_level_10_8008368C
 

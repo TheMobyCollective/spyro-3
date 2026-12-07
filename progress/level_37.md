@@ -34,7 +34,7 @@
 - [x] MobyUpdate_260_level_37
 - [ ] MobyUpdate_272_level_37
 - [ ] MobyUpdate_483_level_37
-- [ ] MobyUpdate_142_level_37
+- [x] MobyUpdate_142_level_37
 - [ ] MobyUpdate_181_level_37
 - [ ] MobyUpdate_193_level_37
 - [ ] MobyUpdate_237_level_37

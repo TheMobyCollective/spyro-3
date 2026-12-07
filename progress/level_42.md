@@ -42,7 +42,7 @@
 - [ ] MobyUpdate_1002_level_42
 - [ ] MobyUpdate_131_level_42
 - [ ] MobyUpdate_134_level_42
-- [ ] MobyUpdate_142_level_42
+- [x] MobyUpdate_142_level_42
 - [x] MobyUpdate_170_level_42
 - [ ] MobyUpdate_198_level_42
 - [ ] MobyUpdate_277_level_42
@@ -52,7 +52,7 @@
 - [ ] MobyUpdate_533_level_42
 - [ ] MobyUpdate_761_level_42
 - [ ] MobyUpdate_762_level_42
-- [ ] MobyUpdate_1022_level_42
+- [x] MobyUpdate_1022_level_42
 - [ ] MobyUpdate_57_level_42
 - [x] MobyUpdate_76_level_42
 - [ ] MobyUpdate_182_level_42

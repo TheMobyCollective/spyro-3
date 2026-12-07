@@ -44,13 +44,13 @@
 - [ ] MobyUpdate_483_level_24
 - [ ] MobyUpdate_563_level_24
 - [x] MobyUpdate_1002_level_24
-- [ ] MobyUpdate_142_level_24
+- [x] MobyUpdate_142_level_24
 - [x] MobyUpdate_170_level_24
 - [ ] MobyUpdate_361_level_24
 - [ ] MobyUpdate_408_level_24
 - [ ] MobyUpdate_459_level_24
 - [ ] MobyUpdate_460_level_24
-- [ ] MobyUpdate_1022_level_24
+- [x] MobyUpdate_1022_level_24
 - [ ] MobyUpdate_15_level_24
 - [ ] MobyUpdate_65_level_24
 - [ ] MobyUpdate_182_level_24

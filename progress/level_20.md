@@ -43,7 +43,7 @@
 - [ ] MobyUpdate_459_level_20
 - [ ] MobyUpdate_460_level_20
 - [ ] MobyUpdate_70_level_20
-- [ ] MobyUpdate_122_level_20
+- [x] MobyUpdate_122_level_20
 - [x] MobyUpdate_265_level_20
 - [ ] MobyUpdate_425_level_20
 - [x] MobyUpdate_426_level_20
@@ -64,7 +64,7 @@
 - [ ] MobyUpdate_132_level_20
 - [x] MobyUpdate_290_level_20
 - [ ] MobyUpdate_311_level_20
-- [ ] MobyUpdate_997_level_20
+- [x] MobyUpdate_997_level_20
 - [x] MobyUpdate_412_level_20
 <!-- moby_spawn -->
 - [ ] func_level_20_80084218

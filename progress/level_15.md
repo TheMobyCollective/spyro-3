@@ -44,7 +44,7 @@
 - [x] MobyUpdate_260_level_15
 - [ ] MobyUpdate_272_level_15
 - [ ] MobyUpdate_29_level_15
-- [ ] MobyUpdate_142_level_15
+- [x] MobyUpdate_142_level_15
 - [ ] MobyUpdate_224_level_15
 - [ ] MobyUpdate_237_level_15
 - [ ] MobyUpdate_377_level_15

@@ -54,7 +54,7 @@
 - [ ] MobyUpdate_729_level_21
 - [ ] MobyUpdate_730_level_21
 - [ ] MobyUpdate_947_level_21
-- [ ] MobyUpdate_1022_level_21
+- [x] MobyUpdate_1022_level_21
 - [ ] MobyUpdate_182_level_21
 - [ ] MobyUpdate_999_level_21
 - [ ] MobyUpdate_1011_level_21

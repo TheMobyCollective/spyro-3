@@ -44,7 +44,7 @@
 - [ ] MobyUpdate_72_level_44
 - [x] MobyUpdate_170_level_44
 - [ ] MobyUpdate_408_level_44
-- [ ] MobyUpdate_1022_level_44
+- [x] MobyUpdate_1022_level_44
 - [ ] MobyUpdate_99_level_44
 - [ ] MobyUpdate_182_level_44
 - [x] MobyUpdate_993_level_44
@@ -67,7 +67,7 @@
 - [ ] MobyUpdate_734_level_44
 - [ ] MobyUpdate_739_level_44
 - [ ] MobyUpdate_740_level_44
-- [ ] MobyUpdate_744_level_44
+- [x] MobyUpdate_744_level_44
 - [x] MobyUpdate_752_level_44
 - [ ] MobyUpdate_756_level_44
 - [ ] MobyUpdate_758_level_44

@@ -51,7 +51,7 @@
 - [ ] MobyUpdate_408_level_11
 - [ ] MobyUpdate_728_level_11
 - [ ] MobyUpdate_1012_level_11
-- [ ] MobyUpdate_1022_level_11
+- [x] MobyUpdate_1022_level_11
 - [ ] MobyUpdate_57_level_11
 - [ ] MobyUpdate_182_level_11
 - [x] MobyUpdate_245_level_11
@@ -80,7 +80,7 @@
 - [ ] MobyUpdate_428_level_11
 - [x] MobyUpdate_443_level_11
 - [ ] MobyUpdate_995_level_11
-- [ ] MobyUpdate_997_level_11
+- [x] MobyUpdate_997_level_11
 - [x] MobyUpdate_412_level_11
 <!-- moby_spawn -->
 - [ ] func_level_11_80084A5C
