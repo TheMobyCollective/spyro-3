@@ -166,9 +166,7 @@ typedef struct {
 } MobyVars71; // possibly shared with 235 due to similar functions
 
 typedef struct {
-    int unk0;
-    int unk4;
-    int unk8;
+    Vector3D unk0;
     int unkC;
     int unk10;
     int unk14;
@@ -221,6 +219,15 @@ typedef struct {
     short m_UnkShort1;
     short m_UnkShort2;
 } MobyVars117;
+
+typedef struct {
+    FodderVars unk0;
+    int unk18;
+    int unk1C;
+    int unk20;
+    int unk24;
+    EnemyTag unk28;
+} MobyVars122;
 
 typedef struct {
     int unk0;
@@ -399,6 +406,11 @@ typedef struct {
 } MobyVars993;
 
 typedef struct {
+    BoxTag unk0;
+    int unk18;
+} MobyVars997;
+
+typedef struct {
     int m_TargetClass;
     int unk4;
     int unk8;
@@ -415,5 +427,15 @@ typedef struct {
     int unkC;
     int unk10;
 } MobyVars1014;
+
+typedef struct {
+    BoxTag unk0;
+    BoxTag unk18;
+    int unk30; // moby link
+    int unk34;
+    int unk38;
+    int unk3C;
+    int unk40;
+} MobyVars1022;
 
 #endif
